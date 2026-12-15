@@ -49,15 +49,3 @@ for (const link of document.querySelectorAll("[data-project]")) {
     });
   }
 }
-
-const orb = document.querySelector(".art");
-const motion = matchMedia("(prefers-reduced-motion: no-preference)");
-orb.addEventListener("pointermove", (event) => {
-  if (!motion.matches || event.pointerType === "touch") return;
-  const box = orb.getBoundingClientRect();
-  const x = (event.clientX - box.left) / box.width - 0.5;
-  const y = (event.clientY - box.top) / box.height - 0.5;
-  orb.style.setProperty("--turn", x * 30 + "deg");
-  orb.style.setProperty("--rise", y * 16 + "px");
-});
-orb.addEventListener("pointerleave", () => orb.removeAttribute("style"));
