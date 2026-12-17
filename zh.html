@@ -6,37 +6,38 @@
     <title>孔姗姗 — AI 应用工程师 / 全栈工程师</title>
     <meta
       name="description"
-      content="我用 Baton 帮开发者管理编程智能体，用 Libitu 帮英语学习者把喜欢的视频和文章变成口语练习。"
+      content="Baton 帮开发者在合并 AI 生成的代码前核验测试和审查结果。Libitu 把视频和文章变成英语口语练习。"
     />
     <meta property="og:title" content="孔姗姗 — AI 应用工程师 / 全栈工程师" />
     <meta
       property="og:description"
-      content="我用 Baton 帮开发者管理编程智能体，用 Libitu 帮英语学习者把喜欢的视频和文章变成口语练习。"
+      content="Baton 帮开发者在合并 AI 生成的代码前核验测试和审查结果。Libitu 把视频和文章变成英语口语练习。"
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kongshan33.github.io/zh.html" />
-    <meta property="og:image" content="https://kongshan33.github.io/assets/orb.webp" />
-    <link rel="icon" href="assets/sk.svg" type="image/svg+xml" />
+    <meta property="og:image" content="https://kongshan33.github.io/assets/sculpture.webp" />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
     <link rel="alternate" hreflang="en" href="https://kongshan33.github.io/" />
     <link rel="alternate" hreflang="zh-CN" href="https://kongshan33.github.io/zh.html" />
     <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="site.css?v=2" />
-    <script defer src="site.js?v=2"></script>
-    <script defer src="orb.js"></script>
+    <link rel="stylesheet" href="site.css?v=3" />
+    <script defer src="site.js?v=3"></script>
+    <script defer src="sculpture.js?v=4"></script>
   </head>
   <body id="top">
     <header>
       <a class="skip" href="#name">跳至正文</a>
       <div class="wrap bar">
         <a href="#top" class="logo" aria-label="孔姗姗"
-          ><img src="assets/sk.svg" width="44" height="30" alt=""
-        /></a>
+          ><img src="assets/mark.svg" width="30" height="30" alt="" />孔姗姗</a
+        >
         <button class="toggle" aria-expanded="false" aria-label="导航菜单" aria-controls="nav">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18" /></svg
           ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
         </button>
         <nav id="nav">
           <a href="#projects">项目</a><a href="#experience">工作经历</a><a href="#about">关于我</a>
+          <a href="#contact">联系我</a>
         </nav>
         <div class="tools">
           <a href="./" lang="en" class="lang"
@@ -46,28 +47,22 @@
               <path d="M3 12h18" /></svg
             >EN</a
           >
-          <a class="pill dark" href="#contact"
-            >联系我
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg
-          ></a>
+          <a class="pill" target="_blank" rel="noopener" href="Shanshan-Kong-zh.pdf"
+            >简历
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
+          </a>
         </div>
       </div>
     </header>
     <main class="wrap">
       <div class="hero">
         <div class="intro">
-          <h1 id="name" tabindex="-1">孔姗姗 <span lang="en">Shanshan Kong</span></h1>
-          <p class="role">AI 应用工程师 / 全栈工程师</p>
-          <p class="bio">
-            我用 Baton 帮开发者管理编程智能体，用 Libitu 帮英语学习者把喜欢的视频和文章变成口语练习。
-          </p>
+          <h1 id="name" tabindex="-1">AI 工程师<span>.</span></h1>
+          <p class="bio">我为开发者做 AI 编程工具，<br />也用语音技术帮人练习英语。</p>
           <div class="actions">
-            <a class="pill dark" target="_blank" rel="noopener" href="Shanshan-Kong-zh.pdf"
-              ><svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M6 2.5h8l5 5v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2zM13 3v5h5M8 12h7M8 16h6"
-                /></svg
-              >查看简历</a
+            <a class="pill dark" href="#projects"
+              >查看项目
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg> </a
             ><a class="pill" href="https://github.com/kongshan33"
               ><svg aria-hidden="true" viewBox="0 0 512 512">
                 <path
@@ -79,8 +74,8 @@
             >
           </div>
         </div>
-        <div class="art" aria-hidden="true">
-          <div class="sphere"><canvas width="168" height="168"></canvas></div>
+        <div class="art">
+          <canvas tabindex="0" role="img" aria-label="粒子雕塑，可拖动或按方向键旋转，按空格键暂停或继续。"></canvas>
         </div>
       </div>
       <section id="projects">
@@ -102,38 +97,47 @@
         </div>
         <div class="projects">
           <article>
-            <img src="assets/baton.webp" width="1080" height="630" alt="" />
+            <div class="cover"><img src="assets/baton.svg" width="600" height="300" alt="" /></div>
             <h3>
-              <a href="https://github.com/kongshan33/baton" data-project="baton" aria-haspopup="dialog"
-                >Baton<span class="open"
-                  ><svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5.5 18.5 18 6M6 6h12v12" /></svg></span
-              ></a>
+              <button type="button" data-project="baton" aria-haspopup="dialog">Baton</button>
+              <a
+                class="open"
+                href="https://github.com/kongshan33/baton"
+                aria-label="在 GitHub 上查看 baton"
+                title="在 GitHub 上查看 baton"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
+              </a>
             </h3>
-            <p>在本地委派编程任务、独立审查代码，并由开发者授权交付。</p>
+            <p>为编程智能体提供可信交付。每次合并前，核验同一版代码的测试和独立审查结果。</p>
           </article>
           <article>
-            <img src="assets/libitu.webp" width="1080" height="630" alt="" />
+            <div class="cover"><img src="assets/libitu.svg" width="600" height="300" alt="" /></div>
             <h3>
-              <a href="https://github.com/kongshan33/Libitu" data-project="libitu" aria-haspopup="dialog"
-                >Libitu<span class="open"
-                  ><svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5.5 18.5 18 6M6 6h12v12" /></svg></span
-              ></a>
+              <button type="button" data-project="libitu" aria-haspopup="dialog">Libitu</button>
+              <a
+                class="open"
+                href="https://github.com/kongshan33/Libitu"
+                aria-label="在 GitHub 上查看 Libitu"
+                title="在 GitHub 上查看 Libitu"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
+              </a>
             </h3>
             <p>从视频和文章里提取表达，逐句跟读，在实时英语对话中练习。</p>
           </article>
           <article>
-            <img src="assets/speech.webp" width="1080" height="630" alt="" />
+            <div class="cover"><img src="assets/speech.svg" width="600" height="300" alt="" /></div>
             <h3>
+              <button type="button" data-project="speech" aria-haspopup="dialog">Speech Phenomena</button>
               <a
+                class="open"
                 href="https://github.com/kongshan33/speech-phenomena"
-                data-project="speech"
-                aria-haspopup="dialog"
-                >speech-phenomena<span class="open"
-                  ><svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5.5 18.5 18 6M6 6h12v12" /></svg></span
-              ></a>
+                aria-label="在 GitHub 上查看 speech-phenomena"
+                title="在 GitHub 上查看 speech-phenomena"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
+              </a>
             </h3>
             <p>研究语音现象检测中的漏检，追踪从候选生成到模型分类的每一步。</p>
           </article>
@@ -147,24 +151,24 @@
           <div class="story">
             <p class="meta">2026 &nbsp; / &nbsp; 独立全栈项目</p>
             <h2 id="title-baton">Baton</h2>
-            <p class="lead">编程智能体在修改代码时意外退出，另一个智能体怎样才能安全接手？</p>
+            <p class="lead">智能体说“完成了”。你准备合并的代码，还是通过测试和审查的那一版吗？</p>
             <p>
-              我开发了本地服务、React 控制台和 macOS 菜单栏应用。Baton 向 Codex、Claude Code 和 ACP
-              智能体派工，用 SQLite
-              记录每次执行计划。确认前一个智能体停止写入后，系统才会释放资源。独立模型审查固定版本，再由开发者验收并授权交付。
+              我做了 Baton，让开发者在本地就能核实这一点。任务开始前，开发者先明确修改范围和验收条件。
+              智能体提交改动后，Baton 固定这版代码，运行离线检查，再交给使用另一种工具和模型的智能体独立审查。
+              找不到合格的审查者，交付就会暂停。
+            </p>
+            <p>
+              每份检查和审查结果都对应具体的代码版本和验收条件。只要其中一项改变，旧结果就会失效。
+              开发者可以查看证据，再决定是否批准合并。合并后，仍可用 <code>baton verify</code> 离线核验提交中记录的交付证据。
             </p>
             <h3>验证与结果</h3>
             <ul>
               <li>
+                81 个脚本化案例里，规则检出了全部 45 个植入缺陷，其中 5 个为告警。36 个良性变更均未误报。
+              </li>
+              <li>
                 本地 27 组模拟重启全部通过。我还分别在检查和 Git
                 操作中强制终止控制器，两次均验证了恢复流程。
-              </li>
-              <li>
-                将耗时检查与 Git 操作移出主进程后，在一次本机慢检查对照中，健康查询耗时从 10,382 毫秒降至
-                8 毫秒。
-              </li>
-              <li>
-                81 个脚本化案例里，规则检出了全部 45 个植入缺陷，其中 5 个为告警。36 个良性变更均未误报。
               </li>
             </ul>
             <h3>技术栈</h3>
@@ -234,7 +238,7 @@
           </form>
           <div class="story">
             <p class="meta">2026 &nbsp; / &nbsp; 独立研究</p>
-            <h2 id="title-speech">speech-phenomena</h2>
+            <h2 id="title-speech">Speech Phenomena</h2>
             <p class="lead">一个语音事件在进入分类器之前，会在哪一步被漏掉？</p>
             <p>
               我在 739 段开发集录音上对比了四种语音编码器，按说话人隔离数据集。通过 MLflow
@@ -273,7 +277,10 @@
             <strong>WorldQuant BRAIN</strong><span>量化研究独立顾问</span><span class="dates">2025</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
-          <p>我为量化策略构建特征，开展回测并分析各项因素对策略表现的影响。</p>
+          <p>
+            在 WorldQuant BRAIN
+            上研究量化策略。我从历史数据中提取特征，用回测检验策略的表现，再把结果拆解到各个因子，分析哪些因子贡献了收益，哪些拖累了表现。
+          </p>
         </details>
         <details>
           <summary>
@@ -281,8 +288,13 @@
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
           <p>
-            通过讯升仕通签约，参与通用汽车官网与低代码平台开发。我负责拖拽组件、动态表单和多语言内容管理，也参与了服务端渲染及
-            Node.js 接口聚合层的开发。
+            我参与了通用汽车官网和低代码平台的开发，用 React 和 TypeScript
+            实现组件拖拽、动态表单和小程序模块。通过接入
+            Strapi，内容编辑可以管理同一页面的多语言版本，并追踪历史修改。
+          </p>
+          <p>
+            为了加快页面加载，我在 Next.js 中实现服务端渲染，按需加载组件并优化缓存。我还参与开发了 Node.js
+            服务，将多个接口的数据汇总后提供给前端。
           </p>
         </details>
         <details>
@@ -291,8 +303,12 @@
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
           <p>
-            我使用 FastAPI 和 React 独立开发数据采集与管理平台，实现基于角色的权限管理、Redis 缓存及
-            WebSocket 实时推送。
+            我独立开发了一套数据采集与管理平台，从采集脚本到管理界面都由我负责。我用 DrissionPage
+            采集网页数据，清洗后存入 MySQL，再通过 FastAPI 提供 REST 接口。
+          </p>
+          <p>
+            在 React 管理界面中，用户可以实时看到数据变化，无需手动刷新。后端通过 WebSocket 推送更新，用
+            Redis 缓存常用数据，并根据用户角色控制访问权限。
           </p>
         </details>
         <details>
@@ -302,18 +318,28 @@
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
           <p>
-            我参与了安全产品和 Electron 桌面工具研发。在 Three.js
-            实时监测大屏中，我采用实例化渲染和服务端分页来展示大量数据，还搭建了 React 项目脚手架和接入
-            GitLab CI 的 Monorepo。
+            我参与了威胁情报小程序、应用合规分析工具和移动应用监测平台的开发。在 Electron
+            桌面工具中，我实现了文本差异比对，以及主进程与渲染进程之间的通信。
+          </p>
+          <p>
+            在实时监测大屏上，我用 Three.js
+            构建可交互的三维视图。面对大量监测数据，我结合实例化渲染、按需加载和服务端分页，控制浏览器每次需要处理的数据量，并通过
+            WebSocket 实时更新画面。
+          </p>
+          <p>
+            我还搭建了 React 项目脚手架和 Monorepo，接入 GitLab CI 和
+            Sentry，让团队可以复用项目配置、自动执行构建并追踪线上错误。
           </p>
         </details>
         <details>
           <summary>
-            <strong>上海形趣科技</strong><span>前端工程师</span
-            ><span class="dates">2017.02 – 2017.09</span
+            <strong>上海形趣科技</strong><span>前端工程师</span><span class="dates">2017.02 – 2017.09</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
-          <p>入职首月独立上线公司官网，随后负责微信端 Web App 的双周迭代和首屏性能优化。</p>
+          <p>
+            入职第一个月，我独立完成了公司官网的开发和上线。之后负责微信端 Web
+            应用，每两周发布一次更新。除了开发新功能，我还按模块维护已有代码，重点优化首次打开页面的加载速度和用户操作后的响应速度。
+          </p>
         </details>
       </section>
       <section id="about" class="split">

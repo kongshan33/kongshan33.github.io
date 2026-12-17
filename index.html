@@ -6,37 +6,38 @@
     <title>Shanshan Kong — AI Application & Full-Stack Engineer</title>
     <meta
       name="description"
-      content="I build Baton for developers working with coding agents and Libitu for people practicing spoken English."
+      content="I built Baton to help developers verify AI-generated code before merging it, and Libitu to help people practice spoken English."
     />
     <meta property="og:title" content="Shanshan Kong — AI Application & Full-Stack Engineer" />
     <meta
       property="og:description"
-      content="I build Baton for developers working with coding agents and Libitu for people practicing spoken English."
+      content="I built Baton to help developers verify AI-generated code before merging it, and Libitu to help people practice spoken English."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kongshan33.github.io/" />
-    <meta property="og:image" content="https://kongshan33.github.io/assets/orb.webp" />
-    <link rel="icon" href="assets/sk.svg" type="image/svg+xml" />
+    <meta property="og:image" content="https://kongshan33.github.io/assets/sculpture.webp" />
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml" />
     <link rel="alternate" hreflang="en" href="https://kongshan33.github.io/" />
     <link rel="alternate" hreflang="zh-CN" href="https://kongshan33.github.io/zh.html" />
     <link rel="preload" href="assets/inter.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="site.css?v=2" />
-    <script defer src="site.js?v=2"></script>
-    <script defer src="orb.js"></script>
+    <link rel="stylesheet" href="site.css?v=3" />
+    <script defer src="site.js?v=3"></script>
+    <script defer src="sculpture.js?v=4"></script>
   </head>
   <body id="top">
     <header>
       <a class="skip" href="#name">Skip to content</a>
       <div class="wrap bar">
         <a href="#top" class="logo" aria-label="Shanshan Kong"
-          ><img src="assets/sk.svg" width="44" height="30" alt=""
-        /></a>
+          ><img src="assets/mark.svg" width="30" height="30" alt="" />Shanshan Kong</a
+        >
         <button class="toggle" aria-expanded="false" aria-label="Menu" aria-controls="nav">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h18M3 16h18" /></svg
           ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" /></svg>
         </button>
         <nav id="nav">
           <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#about">About</a>
+          <a href="#contact">Contact</a>
         </nav>
         <div class="tools">
           <a href="zh.html" lang="zh-CN" class="lang"
@@ -46,29 +47,24 @@
               <path d="M3 12h18" /></svg
             >中文</a
           >
-          <a class="pill dark" href="#contact"
-            >Get in touch
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg
-          ></a>
+          <a class="pill" target="_blank" rel="noopener" href="Shanshan-Kong-en.pdf"
+            >Résumé
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
+          </a>
         </div>
       </div>
     </header>
     <main class="wrap">
       <div class="hero">
         <div class="intro">
-          <h1 id="name" tabindex="-1">Shanshan Kong</h1>
-          <p class="role">AI Application & Full-Stack Engineer</p>
+          <h1 id="name" tabindex="-1">AI Engineer<span>.</span></h1>
           <p class="bio">
-            I build Baton for developers working with coding agents and Libitu for people practicing
-            spoken English.
+            I build full-stack AI applications, from coding agents to real-time speech systems.
           </p>
           <div class="actions">
-            <a class="pill dark" target="_blank" rel="noopener" href="Shanshan-Kong-en.pdf"
-              ><svg viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M6 2.5h8l5 5v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-15a2 2 0 0 1 2-2zM13 3v5h5M8 12h7M8 16h6"
-                /></svg
-              >View résumé</a
+            <a class="pill dark" href="#projects"
+              >View projects
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6" /></svg> </a
             ><a class="pill" href="https://github.com/kongshan33"
               ><svg aria-hidden="true" viewBox="0 0 512 512">
                 <path
@@ -80,13 +76,17 @@
             >
           </div>
         </div>
-        <div class="art" aria-hidden="true">
-          <div class="sphere"><canvas width="168" height="168"></canvas></div>
+        <div class="art">
+          <canvas
+            tabindex="0"
+            role="img"
+            aria-label="Particle sculpture. Drag or use arrow keys to rotate. Press Space to pause or resume."
+          ></canvas>
         </div>
       </div>
       <section id="projects">
         <div class="heading">
-          <h2>Selected projects</h2>
+          <h2>Selected Projects</h2>
           <div class="modes" role="group" aria-label="Project layout">
             <button aria-label="Grid view" data-view="grid" aria-pressed="true">
               <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -103,38 +103,47 @@
         </div>
         <div class="projects">
           <article>
-            <img src="assets/baton.webp" width="1080" height="630" alt="" />
+            <div class="cover"><img src="assets/baton.svg" width="600" height="300" alt="" /></div>
             <h3>
-              <a href="https://github.com/kongshan33/baton" data-project="baton" aria-haspopup="dialog"
-                >Baton<span class="open"
-                  ><svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5.5 18.5 18 6M6 6h12v12" /></svg></span
-              ></a>
+              <button type="button" data-project="baton" aria-haspopup="dialog">Baton</button>
+              <a
+                class="open"
+                href="https://github.com/kongshan33/baton"
+                aria-label="View baton on GitHub"
+                title="View baton on GitHub"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
+              </a>
             </h3>
-            <p>A local workspace for delegating, reviewing, and shipping code with AI agents.</p>
+            <p>Trusted delivery for AI coding agents, with tests and independent review tied to the exact revision.</p>
           </article>
           <article>
-            <img src="assets/libitu.webp" width="1080" height="630" alt="" />
+            <div class="cover"><img src="assets/libitu.svg" width="600" height="300" alt="" /></div>
             <h3>
-              <a href="https://github.com/kongshan33/Libitu" data-project="libitu" aria-haspopup="dialog"
-                >Libitu<span class="open"
-                  ><svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5.5 18.5 18 6M6 6h12v12" /></svg></span
-              ></a>
+              <button type="button" data-project="libitu" aria-haspopup="dialog">Libitu</button>
+              <a
+                class="open"
+                href="https://github.com/kongshan33/Libitu"
+                aria-label="View Libitu on GitHub"
+                title="View Libitu on GitHub"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
+              </a>
             </h3>
             <p>English speaking practice built around videos, articles, and live voice conversations.</p>
           </article>
           <article>
-            <img src="assets/speech.webp" width="1080" height="630" alt="" />
+            <div class="cover"><img src="assets/speech.svg" width="600" height="300" alt="" /></div>
             <h3>
+              <button type="button" data-project="speech" aria-haspopup="dialog">Speech Phenomena</button>
               <a
+                class="open"
                 href="https://github.com/kongshan33/speech-phenomena"
-                data-project="speech"
-                aria-haspopup="dialog"
-                >speech-phenomena<span class="open"
-                  ><svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M5.5 18.5 18 6M6 6h12v12" /></svg></span
-              ></a>
+                aria-label="View speech-phenomena on GitHub"
+                title="View speech-phenomena on GitHub"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
+              </a>
             </h3>
             <p>A study of missed speech events in audio alignment and classification.</p>
           </article>
@@ -148,29 +157,27 @@
           <div class="story">
             <p class="meta">2026 &nbsp; / &nbsp; Solo full-stack project</p>
             <h2 id="title-baton">Baton</h2>
-            <p class="lead">
-              When a coding agent stops halfway through a change, how can another one pick up the work
-              safely?
+            <p class="lead">An agent says the work is done. Is the code you’re about to merge the exact version that passed review?</p>
+            <p>
+              I built Baton so developers can verify that locally. You define the scope and acceptance
+              criteria up front. Baton freezes the agent’s changes, runs offline checks, and sends that
+              revision to an independent reviewer using a different tool and model family. If no qualified
+              reviewer is available, delivery stops.
             </p>
             <p>
-              I built a local service, a React dashboard, and a macOS menu bar app. Baton assigns work to
-              Codex, Claude Code, and ACP agents. It records each plan in SQLite and reserves resources
-              until the previous agent has stopped writing. A separate model reviews a fixed revision
-              before the developer approves delivery.
+              Each result is tied to both the code and the acceptance criteria. Change either and the
+              results expire. You can inspect the evidence before approving the merge and verify the
+              recorded evidence offline afterward with <code>baton verify</code>.
             </p>
             <h3>What I tested</h3>
             <ul>
               <li>
-                All 27 local restart simulations passed. I also killed the controller during a check and
-                a Git operation in separate trials and verified recovery in both.
+                Across 81 scripted cases, review rules flagged all 45 seeded defects, including 5 warnings.
+                None of the 36 benign changes triggered a false alarm.
               </li>
               <li>
-                Moving slow checks and Git operations out of the main process cut health query latency
-                from 10,382 ms to 8 ms in one local comparison.
-              </li>
-              <li>
-                Across 81 scripted cases, review rules flagged all 45 seeded defects, including 5
-                warnings. None of the 36 benign changes triggered a false alarm.
+                All 27 local restart simulations passed. I also killed the controller during a check and a
+                Git operation in separate trials and verified recovery in both.
               </li>
             </ul>
             <h3>Tools</h3>
@@ -202,20 +209,20 @@
               said?
             </p>
             <p>
-              I built a browser extension to collect material, a web app for shadowing and conversation,
-              and a voice service that can reconnect across tabs. The server checks every quote in the AI
+              I built a browser extension to collect material, a web app for shadowing and conversation, and
+              a voice service that can reconnect across tabs. The server checks every quote in the AI
               feedback against the learner’s words before it calculates a score.
             </p>
             <h3>What I tested</h3>
             <ul>
               <li>
-                I wrote 30 regression cases and ran each one three times. Schema checks and limited
-                repair attempts raised the number of expected outcomes from 77 to 90 out of 90.
+                I wrote 30 regression cases and ran each one three times. Schema checks and limited repair
+                attempts raised the number of expected outcomes from 77 to 90 out of 90.
               </li>
               <li>
                 Separating initial analysis from precise alignment reduced median compute time for early
-                results from 22.73 s to 5.06 s. This local backlog test used one recording and three
-                trials per mode, excluding upload and browser time.
+                results from 22.73 s to 5.06 s. This local backlog test used one recording and three trials
+                per mode, excluding upload and browser time.
               </li>
             </ul>
             <h3>Tools</h3>
@@ -245,7 +252,7 @@
           </form>
           <div class="story">
             <p class="meta">2026 &nbsp; / &nbsp; Independent research</p>
-            <h2 id="title-speech">speech-phenomena</h2>
+            <h2 id="title-speech">Speech Phenomena</h2>
             <p class="lead">What happens to a speech event before the classifier ever sees it?</p>
             <p>
               I compared four speech encoders on 739 development recordings, keeping speakers separate
@@ -255,8 +262,8 @@
             <h3>What I tested</h3>
             <ul>
               <li>
-                Of 735 confirmed positives, 172 were lost during candidate generation and alignment.
-                Changes to the classifier alone could never recover those cases.
+                Of 735 confirmed positives, 172 were lost during candidate generation and alignment. Changes
+                to the classifier alone could never recover those cases.
               </li>
               <li>
                 I ran frozen encoders, partial unfreezing, and LoRA with three seeds each. Fine-tuning
@@ -288,8 +295,9 @@
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
           <p>
-            I built features for quantitative strategies, backtested them, and analyzed which factors
-            explained their performance.
+            I researched quantitative strategies on WorldQuant BRAIN. I turned historical data into features
+            and backtested strategies that used them. I then broke down the results by factor to see which
+            ones contributed to returns and which detracted from them.
           </p>
         </details>
         <details>
@@ -299,9 +307,14 @@
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
           <p>
-            On contract through Xunsheng Shitong, I built drag-and-drop components, dynamic forms, and
-            multilingual publishing tools for GM’s website and low-code platform. I also worked on server
-            rendering and a Node.js service that combined data from multiple APIs.
+            I built drag-and-drop components, dynamic forms, and mini-app modules for GM’s website and
+            low-code platform using React and TypeScript. I integrated Strapi so editors could manage
+            translations and track changes to each page.
+          </p>
+          <p>
+            To speed up page loads, I implemented server-side rendering in Next.js, loaded components on
+            demand, and tuned caching. I also helped build a Node.js service that combined data from several
+            APIs for the frontend.
           </p>
         </details>
         <details>
@@ -311,8 +324,14 @@
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
           <p>
-            I built a data collection and management platform with FastAPI and React, including
-            role-based permissions, Redis caching, and live WebSocket updates.
+            I built a data collection and management platform on my own, from the collection scripts to the
+            React dashboard. I used DrissionPage to collect web data, cleaned it, stored it in MySQL, and
+            exposed it through a REST API built with FastAPI.
+          </p>
+          <p>
+            The dashboard received live updates over WebSockets so users could see changes without
+            refreshing the page. On the backend, I cached frequently requested data in Redis and managed
+            access by user role.
           </p>
         </details>
         <details>
@@ -322,20 +341,31 @@
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
           <p>
-            I built interfaces for security products and Electron desktop tools. For a live Three.js
-            monitoring dashboard, I used instanced rendering and server-side pagination to handle large
-            datasets. I also set up React project templates and a monorepo with GitLab CI.
+            I worked on a threat intelligence mini-app, compliance analysis tools, and a platform for
+            monitoring mobile apps. For our Electron desktop tools, I built a text comparison feature and
+            implemented messaging between the main and renderer processes.
+          </p>
+          <p>
+            I built an interactive 3D monitoring dashboard with Three.js. To keep large datasets manageable
+            in the browser, I combined instanced rendering, on-demand loading, and server-side pagination.
+            WebSockets kept the display up to date.
+          </p>
+          <p>
+            I also created a React project template and set up a monorepo so the team could reuse project
+            configurations. I integrated GitLab CI to automate builds and Sentry to track errors in
+            production.
           </p>
         </details>
         <details>
           <summary>
-            <strong>Shanghai Xingqu Technology</strong><span>Frontend Engineer</span
-            ><span class="dates">Feb – Sep 2017</span
+            <strong>ShapeJoy</strong><span>Frontend Engineer</span><span class="dates">Feb – Sep 2017</span
             ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M12 5v14" /></svg>
           </summary>
           <p>
-            I launched the company website in my first month and then shipped updates to its WeChat web
-            app every two weeks.
+            I built and launched the company website on my own in my first month. I then took over frontend
+            development for the WeChat web app, shipping updates every two weeks. Alongside feature work, I
+            maintained individual modules and focused on making the first screen load faster and
+            interactions feel more responsive.
           </p>
         </details>
       </section>
@@ -343,9 +373,9 @@
         <h2>About</h2>
         <div>
           <p class="lead">
-            I started in frontend engineering, building interfaces for security teams and desktop tools.
-            Now I work across the stack, from the controls a developer sees to the models and background
-            jobs behind them.
+            I started in frontend engineering, building interfaces for security teams and desktop tools. Now
+            I work across the stack, from the controls a developer sees to the models and background jobs
+            behind them.
           </p>
           <dl>
             <dt>AI & speech</dt>

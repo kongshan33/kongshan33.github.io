@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300">
+  <defs>
+    <linearGradient id="light">
+      <stop stop-color="#51ffde" stop-opacity=".05"/><stop offset=".27" stop-color="#51ffde"/>
+      <stop offset=".51" stop-color="white"/><stop offset=".7" stop-color="#51ffde"/>
+      <stop offset="1" stop-color="#51ffde" stop-opacity=".05"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="7"/></filter>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 24V0H24" stroke="#79dada" stroke-opacity=".15" fill="none"/>
+    </pattern>
+    <path id="voice" stroke="url(#light)" stroke-width="6" stroke-linecap="round" d="
+      M3 149v2
+      M14 149v2
+      M25 149v2
+      M36 148v4
+      M47 148v4
+      M58 146v8
+      M69 146v8
+      M80 146v8
+      M91 147v6
+      M102 148v4
+      M113 144v12
+      M124 141v18
+      M135 131v38
+      M146 132v36
+      M157 137v26
+      M168 141v18
+      M179 145v10
+      M190 130v40
+      M201 122v56
+      M212 95v110
+      M223 101v98
+      M234 119v62
+      M245 131v38
+      M256 140v20
+      M267 113v74
+      M278 103v94
+      M289 66v168
+      M300 81v138
+      M311 112v76
+      M322 129v42
+      M333 140v20
+      M344 114v72
+      M355 108v84
+      M366 85v130
+      M377 100v100
+      M388 126v48
+      M399 137v26
+      M410 144v12
+      M421 132v36
+      M432 131v38
+      M443 124v52
+      M454 131v38
+      M465 142v16
+      M476 146v8
+      M487 148v4
+      M498 145v10
+      M509 145v10
+      M520 144v12
+      M531 146v8
+      M542 148v4
+      M553 148v4
+      M564 149v2
+      M575 148v4
+      M586 149v2
+      M597 148v4
+    "/>
+  </defs>
+  <rect width="600" height="300" fill="url(#grid)"/>
+  <use href="#voice" filter="url(#glow)" stroke-width="10"/>
+  <use href="#voice"/>
+</svg>

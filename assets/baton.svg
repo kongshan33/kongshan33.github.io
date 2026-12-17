@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300">
+  <defs>
+    <pattern id="dots" width="21" height="21" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#cabaff" opacity=".25"/>
+    </pattern>
+    <linearGradient id="glass" x2=".8" y2="1">
+      <stop stop-color="#dabfff"/><stop offset=".36" stop-color="#7952e8" stop-opacity=".72"/>
+      <stop offset=".67" stop-color="#502eaf" stop-opacity=".68"/><stop offset="1" stop-color="#9968ff"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#f8eaff"/><stop offset=".26" stop-color="#8167ff"/><stop offset=".5" stop-color="#fff"/>
+      <stop offset=".68" stop-color="#7650ff"/><stop offset="1" stop-color="#ecdfff"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    <rect id="pane" width="166" height="166" x="-83" y="-83" rx="21" transform="scale(1 .51) rotate(45)" />
+    <g id="layer">
+      <use href="#pane" fill="#8551ff" filter="url(#glow)"/>
+      <use href="#pane" y="6" fill="#3a168c" stroke="url(#edge)" stroke-width="3"/>
+      <use href="#pane" fill="url(#glass)" stroke="#dbcfff" stroke-width="2.5"/>
+      <use href="#pane" transform="scale(.92)" fill="none" stroke="#ebdbff" opacity=".4"/>
+    </g>
+  </defs>
+  <rect width="600" height="300" fill="url(#dots)"/>
+  <g transform="translate(300 155)">
+    <use href="#layer" y="46"/><use href="#layer"/><use href="#layer" y="-46"/>
+    <path d="M-35-46l23 12m8 4 43-23" stroke="white" stroke-width="9" stroke-linecap="round" fill="none"/>
+  </g>
+</svg>

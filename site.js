@@ -35,11 +35,9 @@ for (const button of views) {
   });
 }
 
-for (const link of document.querySelectorAll("[data-project]")) {
-  const modal = document.getElementById(link.dataset.project);
-  link.addEventListener("click", (event) => {
-    if (!modal.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    event.preventDefault();
+for (const button of document.querySelectorAll("[data-project]")) {
+  const modal = document.getElementById(button.dataset.project);
+  button.addEventListener("click", () => {
     modal.showModal();
     modal.scrollTop = 0;
   });
