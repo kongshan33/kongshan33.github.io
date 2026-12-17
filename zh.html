@@ -6,12 +6,12 @@
     <title>孔姗姗 — AI 应用工程师 / 全栈工程师</title>
     <meta
       name="description"
-      content="Baton 帮开发者在合并 AI 生成的代码前核验测试和审查结果。Libitu 把视频和文章变成英语口语练习。"
+      content="Baton 是面向编程智能体的可信交付助手，通过本地 Agent 运行时调度任务、处理故障并核验合并证据。Libitu 把视频和文章变成英语口语练习。"
     />
     <meta property="og:title" content="孔姗姗 — AI 应用工程师 / 全栈工程师" />
     <meta
       property="og:description"
-      content="Baton 帮开发者在合并 AI 生成的代码前核验测试和审查结果。Libitu 把视频和文章变成英语口语练习。"
+      content="Baton 是面向编程智能体的可信交付助手，通过本地 Agent 运行时调度任务、处理故障并核验合并证据。Libitu 把视频和文章变成英语口语练习。"
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kongshan33.github.io/zh.html" />
@@ -109,7 +109,7 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
               </a>
             </h3>
-            <p>为编程智能体提供可信交付。每次合并前，核验同一版代码的测试和独立审查结果。</p>
+            <p>面向 Coding Agent 的可信交付助手。由本地运行时调度任务，确保测试和独立审查针对同一版代码。</p>
           </article>
           <article>
             <div class="cover"><img src="assets/libitu.svg" width="600" height="300" alt="" /></div>
@@ -151,28 +151,35 @@
           <div class="story">
             <p class="meta">2026 &nbsp; / &nbsp; 独立全栈项目</p>
             <h2 id="title-baton">Baton</h2>
-            <p class="lead">智能体说“完成了”。你准备合并的代码，还是通过测试和审查的那一版吗？</p>
+            <p class="lead">合并前，怎么确认眼前这版代码就是通过测试和独立审查的那一版？</p>
             <p>
-              我做了 Baton，让开发者在本地就能核实这一点。任务开始前，开发者先明确修改范围和验收条件。
-              智能体提交改动后，Baton 固定这版代码，运行离线检查，再交给使用另一种工具和模型的智能体独立审查。
-              找不到合格的审查者，交付就会暂停。
+              我开发了 Baton，把每次测试和审查的结果绑定到具体提交和验收条件。目标分支更新后，
+              Baton 会重放补丁并重新验证。开发者核对证据后决定是否合并，合并后还可以用
+              <code>baton verify</code> 离线核验交付记录。
             </p>
+            <h3>Agent 运行时与后端</h3>
             <p>
-              每份检查和审查结果都对应具体的代码版本和验收条件。只要其中一项改变，旧结果就会失效。
-              开发者可以查看证据，再决定是否批准合并。合并后，仍可用 <code>baton verify</code> 离线核验提交中记录的交付证据。
+              我用 Node.js 实现单写控制器，统一将任务状态写入 SQLite。调度器根据角色能力、可用额度和工作区占用情况分配任务，
+              并核对底层模型族，避免同一模型通过不同工具审查自己的代码。
             </p>
-            <h3>验证与结果</h3>
             <ul>
               <li>
-                81 个脚本化案例里，规则检出了全部 45 个植入缺陷，其中 5 个为告警。36 个良性变更均未误报。
+                <strong>故障接管。</strong>Python 监管进程按 PID 和启动时间追踪后代进程，确认整棵进程树停止写入后才移交工作区。
+                一次受控演练中，Claude Code 认证失败，Baton 自动改派 Antigravity 继续开发，最后由 Codex 独立审查。
               </li>
               <li>
-                本地 27 组模拟重启全部通过。我还分别在检查和 Git
-                操作中强制终止控制器，两次均验证了恢复流程。
+                <strong>崩溃恢复。</strong>控制器在派工前记录操作，重启后按执行代次和输入哈希核对回执，避免重复执行已完成的 Git 操作。
+                本地 27 组模拟重启全部通过。我还在检查和 Git 操作期间分别用 SIGKILL 终止控制器，两次均成功恢复。
+              </li>
+              <li>
+                <strong>并发执行。</strong>我将耗时检查和 Git 操作移到独立进程，让其他项目在检查期间仍能启动任务。
+                在一次本机慢检查对照中，健康查询耗时从 <strong>10,382 毫秒降至 8 毫秒</strong>，取消请求受理耗时从 4,421 毫秒降至 7 毫秒。
               </li>
             </ul>
+            <h3>交付规则验证</h3>
+            <p>在 81 个脚本化案例中，规则检出了全部 45 个植入缺陷，其中 5 个触发告警。36 个正常改动均未误报。</p>
             <h3>技术栈</h3>
-            <p>TypeScript · React · Node.js · Python · SQLite · MCP · ACP · Git</p>
+            <p>TypeScript · Node.js · Python · SQLite · MCP · ACP · Git worktrees · macOS Seatbelt · React</p>
             <div class="actions">
               <a class="pill dark" href="https://github.com/kongshan33/baton"
                 ><svg aria-hidden="true" viewBox="0 0 512 512">

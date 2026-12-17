@@ -6,12 +6,12 @@
     <title>Shanshan Kong — AI Application & Full-Stack Engineer</title>
     <meta
       name="description"
-      content="I built Baton to help developers verify AI-generated code before merging it, and Libitu to help people practice spoken English."
+      content="I built Baton, a trusted delivery assistant with a local coding agent runtime, and Libitu, an app for spoken English practice."
     />
     <meta property="og:title" content="Shanshan Kong — AI Application & Full-Stack Engineer" />
     <meta
       property="og:description"
-      content="I built Baton to help developers verify AI-generated code before merging it, and Libitu to help people practice spoken English."
+      content="I built Baton, a trusted delivery assistant with a local coding agent runtime, and Libitu, an app for spoken English practice."
     />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://kongshan33.github.io/" />
@@ -115,7 +115,7 @@
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 18.5 18 6M6 6h12v12" /></svg>
               </a>
             </h3>
-            <p>Trusted delivery for AI coding agents, with tests and independent review tied to the exact revision.</p>
+            <p>A trusted delivery assistant for coding agents. Its local runtime schedules work and ties tests and independent reviews to the same commit.</p>
           </article>
           <article>
             <div class="cover"><img src="assets/libitu.svg" width="600" height="300" alt="" /></div>
@@ -157,31 +157,41 @@
           <div class="story">
             <p class="meta">2026 &nbsp; / &nbsp; Solo full-stack project</p>
             <h2 id="title-baton">Baton</h2>
-            <p class="lead">An agent says the work is done. Is the code you’re about to merge the exact version that passed review?</p>
+            <p class="lead">How do you know the code you’re about to merge is the exact revision that passed tests and independent review?</p>
             <p>
-              I built Baton so developers can verify that locally. You define the scope and acceptance
-              criteria up front. Baton freezes the agent’s changes, runs offline checks, and sends that
-              revision to an independent reviewer using a different tool and model family. If no qualified
-              reviewer is available, delivery stops.
+              I built Baton to tie each test result and review to a specific commit and its acceptance criteria.
+              If the target branch advances, Baton replays the patch and reruns validation. Developers can
+              inspect the evidence before approving a merge and verify it offline afterward with <code>baton verify</code>.
             </p>
+            <h3>Agent runtime and backend</h3>
             <p>
-              Each result is tied to both the code and the acceptance criteria. Change either and the
-              results expire. You can inspect the evidence before approving the merge and verify the
-              recorded evidence offline afterward with <code>baton verify</code>.
+              I built a Node.js controller that serves as the sole writer of task state in SQLite.
+              The scheduler checks role eligibility, available quota, and workspace conflicts. It also
+              checks the model family behind each tool so a model cannot review its own code under another name.
             </p>
-            <h3>What I tested</h3>
             <ul>
               <li>
-                Across 81 scripted cases, review rules flagged all 45 seeded defects, including 5 warnings.
-                None of the 36 benign changes triggered a false alarm.
+                <strong>Agent failover.</strong> A Python supervisor tracks descendants by PID and start time.
+                Baton hands off a workspace only after the entire process tree stops writing. In a controlled
+                authentication failure drill, Baton reassigned work from Claude Code to Antigravity,
+                then routed the change to Codex for independent review.
               </li>
               <li>
-                All 27 local restart simulations passed. I also killed the controller during a check and a
-                Git operation in separate trials and verified recovery in both.
+                <strong>Crash recovery.</strong> The controller logs operations before dispatch and matches receipts
+                by attempt and input hash on restart to avoid repeating completed Git operations. All 27 local
+                restart simulations passed. I also verified recovery after sending SIGKILL to the controller
+                during a check and a Git operation in separate trials.
+              </li>
+              <li>
+                <strong>Concurrency.</strong> I moved checks and Git operations into separate processes so other
+                projects could start tasks during slow checks. In one local comparison, health endpoint latency
+                <strong>fell from 10,382 ms to 8 ms</strong> and cancellation acknowledgment time fell from 4,421 ms to 7 ms.
               </li>
             </ul>
+            <h3>Testing the delivery rules</h3>
+            <p>In 81 scripted cases, the rules flagged all 45 seeded defects, including five warnings, with no false positives on 36 benign changes.</p>
             <h3>Tools</h3>
-            <p>TypeScript · React · Node.js · Python · SQLite · MCP · ACP · Git</p>
+            <p>TypeScript · Node.js · Python · SQLite · MCP · ACP · Git worktrees · macOS Seatbelt · React</p>
             <div class="actions">
               <a class="pill dark" href="https://github.com/kongshan33/baton"
                 ><svg aria-hidden="true" viewBox="0 0 512 512">
